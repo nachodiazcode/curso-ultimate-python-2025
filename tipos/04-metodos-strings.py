@@ -1,0 +1,11 @@
+animal = "       ChanCHito FELIZ"
+print(animal.upper())
+print(animal.lower())
+print(animal.strip().capitalize())
+print(animal.title())
+print(animal.strip())
+print(animal.rstrip())
+print(animal.find("p"))
+print(animal.replace("nCH", "i"))
+print("nCH" in animal)
+print("p" not in  animal)
